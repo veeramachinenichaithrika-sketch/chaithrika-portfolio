@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#7C4DFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#b78cff" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="none"/>
+  <g stroke="url(#g)" stroke-opacity="0.6" stroke-width="1">
+    <!-- grid lines -->
+    <path d="M50 100 L750 100 M50 200 L750 200 M50 300 L750 300 M50 400 L750 400 M50 500 L750 500"/>
+    <path d="M150 30 L150 570 M300 30 L300 570 M450 30 L450 570 M600 30 L600 570"/>
+  </g>
+  <g fill="url(#g)" opacity="0.95">
+    <!-- nodes -->
+    <circle cx="150" cy="100" r="6" />
+    <circle cx="300" cy="200" r="6" />
+    <circle cx="450" cy="300" r="6" />
+    <circle cx="600" cy="400" r="6" />
+    <circle cx="150" cy="500" r="6" />
+  </g>
+</svg>

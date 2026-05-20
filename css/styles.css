@@ -1,0 +1,85 @@
+:root{
+  --bg:#0b0f14;
+  --surface:#0f1720;
+  --muted:#9aa6b2;
+  --accent:#7C4DFF; /* electric violet */
+  --glass: rgba(255,255,255,0.03);
+  --radius:12px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:linear-gradient(180deg,var(--bg),#061018 60%);
+  color:#e6eef6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+.container{max-width:1100px;margin:0 auto;padding:60px 24px}
+.site-header{position:sticky;top:0;backdrop-filter:blur(6px);z-index:40;border-bottom:1px solid rgba(255,255,255,0.03);background:linear-gradient(180deg,rgba(11,15,20,0.6),transparent)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px}
+.brand{font-family:Space Grotesk, Inter, sans-serif;font-weight:600;color:var(--accent);text-decoration:none;font-size:1.05rem}
+.nav-list{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+.nav-list a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px}
+.nav-list a:hover{background:var(--glass);color:#fff}
+.nav-toggle{display:none;background:none;border:0;color:var(--muted);font-size:20px}
+
+.hero{position:relative;min-height:70vh;display:flex;align-items:center}
+#particles{position:absolute;inset:0;z-index:0}
+.hero-inner{position:relative;z-index:3;display:flex;gap:40px;align-items:center;justify-content:space-between;padding:80px 24px}
+.hero-visual{flex:1;opacity:0.2}
+.nn-grid{width:100%;max-width:420px;display:block}
+.hero-content{flex:1;max-width:720px}
+.eyebrow{color:var(--muted);margin:0 0 8px}
+.name{font-family:Space Grotesk, serif;font-size:clamp(2rem,6vw,3.6rem);margin:0 0 8px}
+.tagline{color:var(--accent);font-weight:600;margin:0 0 12px}
+.lead{color:var(--muted);margin-bottom:18px;font-size:1.05rem}
+.hero-ctas .btn{margin-right:12px}
+
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;color:inherit;border:1px solid transparent}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#b78cff);color:#041124}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06)}
+
+h2{font-family:Space Grotesk;margin-top:0}
+
+.skills .tags span{display:inline-block;background:rgba(255,255,255,0.04);padding:6px 10px;margin:6px;border-radius:999px;color:var(--muted)}
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+
+.projects .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+.card h3{margin-top:0}
+.meta{color:var(--muted);font-size:0.95rem}
+
+.education .timeline{padding-left:18px}
+.timeline li{margin:14px 0}
+
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.cert{padding:14px;border-radius:10px;background:rgba(255,255,255,0.02);color:var(--muted)}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.contact-info a{color:var(--accent)}
+.contact-form label{display:block;margin-top:10px;color:var(--muted);font-size:0.95rem}
+.contact-form input,.contact-form textarea{width:100%;padding:10px;margin-top:6px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:#07101a;color:#eaf4ff}
+.form-actions{margin-top:12px}
+
+.site-footer{padding:28px 24px;border-top:1px solid rgba(255,255,255,0.03);margin-top:40px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.socials a{color:var(--muted);text-decoration:none}
+
+.back-to-top{position:fixed;right:18px;bottom:18px;border-radius:50%;width:44px;height:44px;border:0;background:linear-gradient(180deg,var(--accent),#b78cff);color:#041124;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(124,77,255,0.16)}
+
+@media(max-width:900px){
+  .hero-inner{flex-direction:column;align-items:flex-start;padding:48px 20px}
+  .hero-visual{display:none}
+  .nav-list{display:none}
+  .nav-toggle{display:block}
+  .contact-grid{grid-template-columns:1fr}
+}
+
+/* simple focus styles */
+a:focus,button:focus,input:focus,textarea:focus{outline:3px solid rgba(124,77,255,0.18);outline-offset:3px}
+
+/* smooth scroll */
+html{scroll-behavior:smooth}
